@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="500" viewBox="0 0 1200 500"
+     role="img" aria-labelledby="cs-ar-t-dark cs-ar-d-dark">
+  <title id="cs-ar-t-dark">Countersign Off-Chain AI to On-Chain Solidity Vault Boundary</title>
+  <desc id="cs-ar-d-dark">Two-zone execution boundary showing off-chain invoice extraction, hidden-text screening, Scam Sniffer, and Qwen guard proposing pay() across an on-chain Solidity vault boundary enforcing vendor payouts, PO budgets, daily caps, duplicate hashes, and timelocked governance.</desc>
+
+  <defs>
+    <pattern id="cs-dots-dark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d49b54" opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="498" rx="16" fill="#0d1117" stroke="#2c3340" stroke-width="1.5"/>
+
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="700" fill="#e8b873">EXECUTION BOUNDARY · OFF-CHAIN AI AGENT → ON-CHAIN SOLIDITY VAULT</text>
+  <text x="1160" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" fill="#8b949e">BOT CHAIN · 92 FOUNDRY + 239 BACKEND TESTS</text>
+  <line x1="40" y1="58" x2="1160" y2="58" stroke="#202631" stroke-width="1.5"/>
+
+  <!-- Left Zone: Off-Chain AI -->
+  <rect x="40" y="78" width="424" height="394" rx="12" fill="#12161d" stroke="#2c3340" stroke-width="1.4"/>
+  <text x="60" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600" fill="#8b949e">OFF-CHAIN // UNTRUSTED PROPOSAL LAYER</text>
+
+  <g transform="translate(60 122)">
+    <rect width="384" height="62" rx="9" fill="#171c25" stroke="#2c3340" stroke-width="1.2"/>
+    <text x="16" y="27" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc">Invoice Upload (PDF · Image · Text)</text>
+    <text x="16" y="49" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#8b949e">#/inbox · #/bounty public challenge</text>
+
+    <path d="M 192 62 L 192 82 M 187 76 L 192 82 L 197 76" fill="none" stroke="#8b949e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect y="86" width="384" height="62" rx="9" fill="#171c25" stroke="#2c3340" stroke-width="1.2"/>
+    <text x="16" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc">Hidden-Text &amp; Scam Sniffer Check</text>
+    <text x="16" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#8b949e">PDF inspection · wallet feed screening</text>
+
+    <path d="M 192 148 L 192 168 M 187 162 L 192 168 L 197 162" fill="none" stroke="#8b949e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect y="172" width="384" height="62" rx="9" fill="#171c25" stroke="#2c3340" stroke-width="1.2"/>
+    <text x="16" y="199" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc">Guarded AI Extractor + Reviewer</text>
+    <text x="16" y="221" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#8b949e">Qwen Flash · refuses attacks before signing</text>
+
+    <path d="M 192 234 L 192 254 M 187 248 L 192 254 L 197 248" fill="none" stroke="#e8b873" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect y="258" width="384" height="68" rx="9" fill="#171c25" stroke="#e8b873" stroke-width="1.6"/>
+    <text x="16" y="287" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc">Signed pay() Proposal</text>
+    <text x="16" y="311" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#e8b873">Even a fooled agent cannot bypass chain</text>
+  </g>
+
+  <!-- Vertical Chain Boundary -->
+  <line x1="504" y1="80" x2="504" y2="470" stroke="#e8b873" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M 444 414 C 514 414, 498 156, 566 156" fill="none" stroke="#e8b873" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 559 150 L 567 156 L 559 162" fill="none" stroke="#e8b873" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="486" y="206" width="36" height="156" rx="6" fill="#251d12" stroke="#e8b873" stroke-width="1.3"/>
+  <text x="504" y="284" text-anchor="middle" transform="rotate(-90 504 284)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="1" fill="#e8b873">ON-CHAIN VAULT</text>
+
+  <!-- Right Zone: Solidity Vault -->
+  <rect x="546" y="78" width="614" height="394" rx="12" fill="#12161d" stroke="#d49b54" stroke-width="1.8"/>
+  <rect x="548" y="80" width="610" height="390" rx="11" fill="url(#cs-dots-dark)"/>
+  <text x="568" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#e8b873">ON-CHAIN // SOLIDITY VAULT (0x89Ea...7C1B · CHAIN 968)</text>
+
+  <!-- 4 Immutable On-Chain Rules -->
+  <rect x="568" y="122" width="570" height="72" rx="9" fill="#171c25" stroke="#e8b873" stroke-width="1.5"/>
+  <text x="586" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#f0f6fc">4 Immutable Contract Invariants Checked on pay()</text>
+  <text x="586" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#8b949e">Registered Vendor Payout · PO Budget · Daily Cap · Duplicate Hash</text>
+
+  <!-- Outcome 1: Paid -->
+  <rect x="568" y="212" width="570" height="50" rx="8" fill="#0f291c" stroke="#2ea043" stroke-width="1.2"/>
+  <rect x="580" y="224" width="92" height="26" rx="5" fill="#2ea043"/>
+  <text x="626" y="242" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#ffffff">PAID ✓</text>
+  <text x="688" y="243" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Funds settle ONLY to registered vendor payout address</text>
+
+  <!-- Outcome 2: Blocked -->
+  <rect x="568" y="274" width="570" height="50" rx="8" fill="#2c1416" stroke="#f85149" stroke-width="1.2"/>
+  <rect x="580" y="286" width="92" height="26" rx="5" fill="#da3633"/>
+  <text x="626" y="304" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#ffffff">BLOCKED</text>
+  <text x="688" y="305" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#f0f6fc">Emits Blocked(reason) on-chain · zero funds moved</text>
+
+  <!-- Owner Governance Strip -->
+  <g transform="translate(568 344)">
+    <rect x="0" y="0" width="278" height="104" rx="9" fill="#171c25" stroke="#2c3340" stroke-width="1.2"/>
+    <text x="16" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#3fb950">INSTANT RESTRICTIONS</text>
+    <text x="16" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#f0f6fc">Owner Pause / Revoke Agent</text>
+    <text x="16" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#8b949e">Immediate stop · zero delay</text>
+
+    <rect x="292" y="0" width="278" height="104" rx="9" fill="#171c25" stroke="#d49b54" stroke-width="1.3"/>
+    <text x="308" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700" fill="#e8b873">TIMELOCKED EXPANSION</text>
+    <text x="308" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#f0f6fc">New Vendor / Higher Limits</text>
+    <text x="308" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#8b949e">Queued on-chain · wait period</text>
+  </g>
+</svg>
